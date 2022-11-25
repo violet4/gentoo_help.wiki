@@ -18,9 +18,13 @@ visudo
 # sync with portage.
 emaint sync --all
 # run the update
+# a: ask
+# v: verbose: print GNU info errors, show USE flags used for each package (when pretending)
+# u: update to the best vers available, which may not always be the highest version number due to masking fror testing and dev.
+# D: deep - consider the entire dependency tree of packages, instead of checking only the immediate dependencies of the packages.
+# N: newuse, include installed packages where USE flags have changed since compilation.
+# world: `selected-packages` contains the user-selected "world" packages that are listed in /var/lib/portage/world, while `selected-sets` contains the nested sets that may be listed in /var/lib/portage/world_sets.
 emerge -avuDN @world
-
-
 
 ```
 
